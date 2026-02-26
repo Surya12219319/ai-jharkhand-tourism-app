@@ -1,0 +1,119 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/gradient_bg"
+    tools:context=".CurrentActivity">
+
+    <!-- 🔹 Circular Image at the Top -->
+    <ImageView
+        android:id="@+id/img_currency_logo"
+        android:layout_width="230dp"
+        android:layout_height="180dp"
+        android:layout_centerHorizontal="true"
+        android:layout_marginTop="60dp"
+
+        android:elevation="10dp"
+        android:scaleType="centerCrop"
+        android:src="@drawable/img_3" />
+
+    <!-- 🔹 Glass-style Main Card -->
+    <LinearLayout
+        android:id="@+id/glass_card_layout"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_below="@id/img_currency_logo"
+        android:layout_marginTop="40dp"
+        android:layout_marginHorizontal="24dp"
+        android:layout_marginBottom="40dp"
+        android:orientation="vertical"
+        android:background="@drawable/glass_card"
+        android:elevation="6dp"
+        android:padding="24dp">
+
+        <!-- 🔸 Title -->
+        <TextView
+            android:id="@+id/tv_title"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center"
+            android:layout_marginBottom="20dp"
+            android:text="💱 Currency Converter"
+            android:textColor="#1E1E1E"
+            android:textSize="26sp"
+            android:textStyle="bold" />
+
+        <!-- 🔸 Input Box -->
+        <EditText
+            android:id="@+id/et_firstConversion"
+            android:layout_width="match_parent"
+            android:layout_height="60dp"
+            android:layout_marginBottom="16dp"
+            android:background="@drawable/input_box"
+            android:gravity="center"
+            android:hint="Enter Amount"
+            android:inputType="numberDecimal"
+            android:padding="12dp"
+            android:textSize="18sp" />
+
+        <!-- 🔸 Currency Spinners -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="20dp"
+            android:gravity="center"
+            android:orientation="horizontal">
+
+            <Spinner
+                android:id="@+id/spinner_firstConversion"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:spinnerMode="dropdown" />
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="⇄"
+                android:textSize="26sp"
+                android:textColor="#007BFF"
+                android:paddingHorizontal="12dp" />
+
+            <Spinner
+                android:id="@+id/spinner_secondConversion"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:spinnerMode="dropdown" />
+        </LinearLayout>
+
+        <!-- 🔸 Convert Button -->
+        <Button
+            android:id="@+id/btn_convert"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Convert Now"
+            android:textColor="#FFFFFF"
+            android:backgroundTint="#007BFF"
+            android:textSize="18sp"
+            android:elevation="8dp"
+            android:paddingVertical="12dp"
+            android:layout_marginBottom="24dp"
+            android:foreground="?android:attr/selectableItemBackgroundBorderless" />
+
+        <!-- 🔸 Result Box -->
+        <TextView
+            android:id="@+id/tv_result"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="💰 Result will appear here"
+            android:textAlignment="center"
+            android:textColor="#2E2E2E"
+            android:textSize="18sp"
+            android:padding="16dp"
+            android:background="@drawable/result_box"
+            android:elevation="4dp" />
+    </LinearLayout>
+
+</RelativeLayout>
